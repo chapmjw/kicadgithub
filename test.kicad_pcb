@@ -90,7 +90,7 @@
 	(footprint "Button_Switch_SMD:SW_DIP_SPSTx07_Slide_6.7x19.34mm_W8.61mm_P2.54mm_LowProfile"
 		(layer "F.Cu")
 		(uuid "14544574-353b-4f75-862c-e6d223beb5ef")
-		(at 133.514 75.562)
+		(at 30.861 86.233)
 		(descr "SMD 7x-dip-switch SPST , Slide, row spacing 8.61 mm (338 mils), body size 6.7x19.34mm (see e.g. https://www.ctscorp.com/wp-content/uploads/219.pdf), SMD, LowProfile")
 		(tags "SMD DIP Switch SPST Slide 8.61mm 338mil SMD LowProfile")
 		(property "Reference" "U3"
@@ -882,7 +882,7 @@
 			)
 		)
 		(point
-			(at 137.819 83.182)
+			(at 35.166 93.853)
 			(size 1.27)
 			(layer "F.Fab")
 			(uuid "85f7db39-d21a-4c8d-88cd-e8946adef828")
@@ -1043,7 +1043,7 @@
 	(footprint "Button_Switch_SMD:SW_DIP_SPSTx07_Slide_6.7x19.34mm_W8.61mm_P2.54mm_LowProfile"
 		(layer "F.Cu")
 		(uuid "3d3c6671-bae3-4760-9bd1-facc18e9641a")
-		(at 120.904 75.562)
+		(at 34.658 147.193)
 		(descr "SMD 7x-dip-switch SPST , Slide, row spacing 8.61 mm (338 mils), body size 6.7x19.34mm (see e.g. https://www.ctscorp.com/wp-content/uploads/219.pdf), SMD, LowProfile")
 		(tags "SMD DIP Switch SPST Slide 8.61mm 338mil SMD LowProfile")
 		(property "Reference" "U2"
@@ -1835,7 +1835,7 @@
 			)
 		)
 		(point
-			(at 125.209 83.182)
+			(at 38.963 154.813)
 			(size 1.27)
 			(layer "F.Fab")
 			(uuid "9e8896c4-f893-49c6-b48d-b8523f5bc0c5")
@@ -1996,7 +1996,7 @@
 	(footprint "Button_Switch_SMD:SW_DIP_SPSTx07_Slide_6.7x19.34mm_W8.61mm_P2.54mm_LowProfile"
 		(layer "F.Cu")
 		(uuid "5d8692bc-3a0f-4a06-bc29-f995eb253f63")
-		(at 108.294 75.562)
+		(at 33.147 45.847)
 		(descr "SMD 7x-dip-switch SPST , Slide, row spacing 8.61 mm (338 mils), body size 6.7x19.34mm (see e.g. https://www.ctscorp.com/wp-content/uploads/219.pdf), SMD, LowProfile")
 		(tags "SMD DIP Switch SPST Slide 8.61mm 338mil SMD LowProfile")
 		(property "Reference" "U1"
@@ -2788,7 +2788,7 @@
 			)
 		)
 		(point
-			(at 112.599 83.182)
+			(at 37.452 53.467)
 			(size 1.27)
 			(layer "F.Fab")
 			(uuid "66d81a91-5e42-4f12-a261-360f8d280e21")
@@ -3093,7 +3093,7 @@
 		(descr "Resistor SMD 0201 (0603 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: https://www.vishay.com/docs/20052/crcw0201e3.pdf)")
 		(tags "resistor")
 		(property "Reference" "R5"
-			(at 0 -1.05 0)
+			(at 99.986 23.486 0)
 			(layer "F.SilkS")
 			(uuid "a80ff934-87ba-45d3-a2df-6ccd19db5b0a")
 			(effects
@@ -3373,7 +3373,7 @@
 		(descr "Resistor SMD 0201 (0603 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: https://www.vishay.com/docs/20052/crcw0201e3.pdf)")
 		(tags "resistor")
 		(property "Reference" "R1"
-			(at 0 -1.05 0)
+			(at -43.143 -17.647 0)
 			(layer "F.SilkS")
 			(uuid "94e2b0b6-e9dd-47da-ac93-20bade9ec6c8")
 			(effects
