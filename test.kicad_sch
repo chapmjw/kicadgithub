@@ -540,6 +540,16 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "Update from Github"
+		(exclude_from_sim no)
+		(at 145.542 71.882 0)
+		(effects
+			(font
+				(size 25.4 25.4)
+			)
+		)
+		(uuid "ceab8e91-7a1a-4ae5-a83a-b70a7b968bd7")
+	)
 	(symbol
 		(lib_id "74xx_IEEE:74HC238")
 		(at 154.432 145.542 0)
