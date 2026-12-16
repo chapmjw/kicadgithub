@@ -666,7 +666,7 @@
 	)
 	(symbol
 		(lib_id "74xx_IEEE:74HC238")
-		(at 50.546 136.144 0)
+		(at 110.236 108.204 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -677,7 +677,7 @@
 		(fields_autoplaced yes)
 		(uuid "6c5fd2e7-6932-4c78-a8a8-010b0b4429c6")
 		(property "Reference" "U1"
-			(at 52.6893 115.824 0)
+			(at 112.3793 87.884 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -688,7 +688,7 @@
 			)
 		)
 		(property "Value" "74HC238"
-			(at 52.6893 118.364 0)
+			(at 112.3793 90.424 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -699,7 +699,7 @@
 			)
 		)
 		(property "Footprint" "Button_Switch_SMD:SW_DIP_SPSTx07_Slide_6.7x19.34mm_W8.61mm_P2.54mm_LowProfile"
-			(at 50.546 136.144 0)
+			(at 110.236 108.204 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -710,7 +710,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 50.546 136.144 0)
+			(at 110.236 108.204 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -721,7 +721,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 50.546 136.144 0)
+			(at 110.236 108.204 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -790,7 +790,7 @@
 	)
 	(symbol
 		(lib_id "74xx_IEEE:74HC238")
-		(at 51.816 59.944 0)
+		(at 111.506 32.004 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -801,7 +801,7 @@
 		(fields_autoplaced yes)
 		(uuid "852a69f3-a017-402d-9dba-79e6bed6afc9")
 		(property "Reference" "U3"
-			(at 53.9593 39.624 0)
+			(at 113.6493 11.684 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -812,7 +812,7 @@
 			)
 		)
 		(property "Value" "74HC238"
-			(at 53.9593 42.164 0)
+			(at 113.6493 14.224 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -823,7 +823,7 @@
 			)
 		)
 		(property "Footprint" "Button_Switch_SMD:SW_DIP_SPSTx07_Slide_6.7x19.34mm_W8.61mm_P2.54mm_LowProfile"
-			(at 51.816 59.944 0)
+			(at 111.506 32.004 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -834,7 +834,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 51.816 59.944 0)
+			(at 111.506 32.004 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -845,7 +845,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 51.816 59.944 0)
+			(at 111.506 32.004 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
