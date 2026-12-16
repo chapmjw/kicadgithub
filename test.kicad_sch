@@ -582,6 +582,130 @@
 	)
 	(symbol
 		(lib_id "74xx_IEEE:74HC238")
+		(at 248.666 120.65 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "30b3ad7b-7a8f-41f1-a68b-3a652e58e990")
+		(property "Reference" "U7"
+			(at 250.8093 100.33 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "74HC238"
+			(at 250.8093 102.87 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Button_Switch_SMD:SW_DIP_SPSTx07_Slide_6.7x19.34mm_W8.61mm_P2.54mm_LowProfile"
+			(at 248.666 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 248.666 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 248.666 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "7"
+			(uuid "099d4d76-df75-46de-a5a0-da0626fcf87f")
+		)
+		(pin "11"
+			(uuid "71c7ba40-8a32-4e9f-b3a1-4d7cee210ed3")
+		)
+		(pin "16"
+			(uuid "9887acea-02ad-4f35-bcaf-62c6e99c78ab")
+		)
+		(pin "2"
+			(uuid "d7924e91-d1cf-41e7-b33d-ecf62278c935")
+		)
+		(pin "3"
+			(uuid "3f6d431c-17ad-48c2-a76f-1d289838e6cc")
+		)
+		(pin "12"
+			(uuid "2f9ce208-457d-4d29-8a19-6781b5935031")
+		)
+		(pin "1"
+			(uuid "41feb4ce-b434-4f97-b684-a21fc3df5d68")
+		)
+		(pin "15"
+			(uuid "d53a8051-3692-47a1-b37a-8a8bca0880fb")
+		)
+		(pin "5"
+			(uuid "478d5296-7bc7-481d-94a3-e346cc69ce87")
+		)
+		(pin "9"
+			(uuid "94724f0d-6b92-4590-85ac-4046d24a69a7")
+		)
+		(pin "6"
+			(uuid "000be7e1-a3d8-410b-b948-83486b41b652")
+		)
+		(pin "8"
+			(uuid "40334d62-f69d-42c8-b96f-dd6cacb3f9bc")
+		)
+		(pin "13"
+			(uuid "d7a9f6e7-edb0-4362-b7eb-fc5c253cd3e1")
+		)
+		(pin "14"
+			(uuid "530db3fa-b8d1-4ba4-86e6-a77942b58b25")
+		)
+		(pin "10"
+			(uuid "97302e7e-33cc-42e0-9ff7-4422edc112aa")
+		)
+		(pin "4"
+			(uuid "8fd70c41-f148-4057-9d5e-a38c084a9939")
+		)
+		(instances
+			(project "test"
+				(path "/9956d9fa-6283-43f1-a542-98708b504bf5"
+					(reference "U7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "74xx_IEEE:74HC238")
 		(at 154.432 145.542 0)
 		(unit 1)
 		(body_style 1)
@@ -699,6 +823,130 @@
 			(project "test"
 				(path "/9956d9fa-6283-43f1-a542-98708b504bf5"
 					(reference "U2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "74xx_IEEE:74HC238")
+		(at 49.784 131.826 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6274dc7a-d9a4-4150-a9a4-d55ae261e0a1")
+		(property "Reference" "U4"
+			(at 51.9273 111.506 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "74HC238"
+			(at 51.9273 114.046 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Button_Switch_SMD:SW_DIP_SPSTx07_Slide_6.7x19.34mm_W8.61mm_P2.54mm_LowProfile"
+			(at 49.784 131.826 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 49.784 131.826 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 49.784 131.826 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "7"
+			(uuid "d70c0ff4-fc93-4118-8574-d4edadc47a4d")
+		)
+		(pin "11"
+			(uuid "4d9a7378-ee0d-4ddd-b5de-179845905a25")
+		)
+		(pin "16"
+			(uuid "049f8ac9-e370-4933-8eb6-11b1bf4d6f8c")
+		)
+		(pin "2"
+			(uuid "41843be0-c6e3-4d18-b7ac-0987f32e7379")
+		)
+		(pin "3"
+			(uuid "3fee8656-2c9f-4007-8549-9796c8646a1e")
+		)
+		(pin "12"
+			(uuid "b35996d0-2e55-4b92-8388-8d74f5c00ce3")
+		)
+		(pin "1"
+			(uuid "63b0ef87-350f-47aa-8ff5-bf7af290e596")
+		)
+		(pin "15"
+			(uuid "0422b167-de20-477b-b4f2-95e176509ba3")
+		)
+		(pin "5"
+			(uuid "b4609377-c23e-4090-bd77-6b0d7921a4b2")
+		)
+		(pin "9"
+			(uuid "9ab7f35b-c7bd-4c1a-a8f7-baeee11ef82e")
+		)
+		(pin "6"
+			(uuid "7b861195-d42b-4d3b-a502-fedcdf3e11bf")
+		)
+		(pin "8"
+			(uuid "88a6f1b5-c09a-42d3-a733-ef463f33f9b8")
+		)
+		(pin "13"
+			(uuid "dd918811-ecfa-4b94-8665-508aed6d1325")
+		)
+		(pin "14"
+			(uuid "aae651c5-ebe8-4dd0-89e4-954ff901addd")
+		)
+		(pin "10"
+			(uuid "db532621-a102-4f9d-ac37-0cacec928a19")
+		)
+		(pin "4"
+			(uuid "4bf5de72-8579-482c-98c8-6f5a7f2cf3d8")
+		)
+		(instances
+			(project "test"
+				(path "/9956d9fa-6283-43f1-a542-98708b504bf5"
+					(reference "U4")
 					(unit 1)
 				)
 			)
@@ -953,6 +1201,130 @@
 		)
 	)
 	(symbol
+		(lib_id "74xx_IEEE:74HC238")
+		(at 203.454 127.254 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8fd2486f-7fbb-454e-9716-478fcf53ca9b")
+		(property "Reference" "U6"
+			(at 205.5973 106.934 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "74HC238"
+			(at 205.5973 109.474 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Button_Switch_SMD:SW_DIP_SPSTx07_Slide_6.7x19.34mm_W8.61mm_P2.54mm_LowProfile"
+			(at 203.454 127.254 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 203.454 127.254 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 203.454 127.254 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "7"
+			(uuid "f8d5ef6b-a56d-4d43-9a16-08d8ff48bc6a")
+		)
+		(pin "11"
+			(uuid "ce5ae693-0585-4370-bbd9-65cb44ca548f")
+		)
+		(pin "16"
+			(uuid "5de69f04-8fcc-46d4-8f0c-385564301abb")
+		)
+		(pin "2"
+			(uuid "7b7b68f3-c17e-47f4-8a10-93ea8155f4fd")
+		)
+		(pin "3"
+			(uuid "e5764efa-7c8a-4a4a-a3f7-a5de68661377")
+		)
+		(pin "12"
+			(uuid "a8a35122-0403-4880-8cba-a292ed40412b")
+		)
+		(pin "1"
+			(uuid "b4b7781e-72bc-4ad4-8e32-772ad5efe82a")
+		)
+		(pin "15"
+			(uuid "2ffe80b4-7f7e-42ea-a9f7-1e791297cb86")
+		)
+		(pin "5"
+			(uuid "73a2bea5-598c-464c-b014-705dd5d52945")
+		)
+		(pin "9"
+			(uuid "d7bece76-2513-49e9-93e4-bf921b6a2b16")
+		)
+		(pin "6"
+			(uuid "e2172a92-02a6-4e1e-925c-d538d2f78733")
+		)
+		(pin "8"
+			(uuid "a9340161-7e95-424b-9f26-c11d892b375b")
+		)
+		(pin "13"
+			(uuid "f1b9541b-d6df-46a2-be67-3a63849b8b84")
+		)
+		(pin "14"
+			(uuid "3dea6a16-1f8d-4188-98e5-2854cfc23f7f")
+		)
+		(pin "10"
+			(uuid "0998195c-91ae-4739-a6ee-5cc02ce3377a")
+		)
+		(pin "4"
+			(uuid "866284d2-5a0d-47dc-bbc4-5a13c4b07187")
+		)
+		(instances
+			(project "test"
+				(path "/9956d9fa-6283-43f1-a542-98708b504bf5"
+					(reference "U6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 153.67 83.82 90)
 		(unit 1)
@@ -1184,6 +1556,130 @@
 			(project "test"
 				(path "/9956d9fa-6283-43f1-a542-98708b504bf5"
 					(reference "R2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "74xx_IEEE:74HC238")
+		(at 90.932 161.798 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ca52cec8-b90d-479f-b263-fc3a8d35481a")
+		(property "Reference" "U5"
+			(at 93.0753 141.478 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "74HC238"
+			(at 93.0753 144.018 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Button_Switch_SMD:SW_DIP_SPSTx07_Slide_6.7x19.34mm_W8.61mm_P2.54mm_LowProfile"
+			(at 90.932 161.798 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 90.932 161.798 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 90.932 161.798 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "7"
+			(uuid "9ace7f95-e876-47ed-a67a-21a098d43990")
+		)
+		(pin "11"
+			(uuid "c44b1280-bc62-4fe3-a733-515755080ff4")
+		)
+		(pin "16"
+			(uuid "660f3dea-7225-4ad9-ba37-18cbe1512f06")
+		)
+		(pin "2"
+			(uuid "f0311108-fde7-4b36-99d2-15eb76220a22")
+		)
+		(pin "3"
+			(uuid "fa3f5484-4fe7-4f63-b96a-c5f43b5821ad")
+		)
+		(pin "12"
+			(uuid "1fb2eae6-4748-4097-b5e1-6b3aff5cf9e0")
+		)
+		(pin "1"
+			(uuid "d5f28d21-f883-4ecb-b231-f411dda79089")
+		)
+		(pin "15"
+			(uuid "9d29b6d3-2c00-4dcc-b942-5611b6c42ad3")
+		)
+		(pin "5"
+			(uuid "90168780-1598-430a-83f2-d2b2f8354e8b")
+		)
+		(pin "9"
+			(uuid "4147a633-a1d8-4131-a850-b6ac29b7b7de")
+		)
+		(pin "6"
+			(uuid "30ea2141-e3b5-479c-a1d0-065d77df5179")
+		)
+		(pin "8"
+			(uuid "f8ee948d-3c5f-46f3-80a0-08c89e570957")
+		)
+		(pin "13"
+			(uuid "ece26c7e-6618-4925-abad-002a32c13060")
+		)
+		(pin "14"
+			(uuid "c24e2423-a685-4768-bae8-328b024f87ff")
+		)
+		(pin "10"
+			(uuid "2bd9643a-dacc-4699-a45c-6e8a26fc6225")
+		)
+		(pin "4"
+			(uuid "00a47b6e-c756-4c11-aab1-7e8914739191")
+		)
+		(instances
+			(project "test"
+				(path "/9956d9fa-6283-43f1-a542-98708b504bf5"
+					(reference "U5")
 					(unit 1)
 				)
 			)
